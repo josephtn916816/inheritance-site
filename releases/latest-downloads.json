@@ -1,35 +1,35 @@
 {
-  "version": "17.0.133",
-  "date": "2026-11-30",
-  "releaseUrl": "https://github.com/heritagewise/heritagewise.github.io/releases/tag/v17.0.133-test",
+  "version": "17.0.134",
+  "date": "2026-12-04",
+  "releaseUrl": "https://github.com/heritagewise/heritagewise.github.io/releases/tag/v17.0.134-test",
   "purpose": "直接安裝測試",
   "windowsSignature": "NotSigned",
   "androidSignature": "Android Debug",
   "assets": [
     {
-      "name": "heritagewise-windows-17.0.133-test.exe",
-      "bytes": 176850545,
-      "sha256": "fdf68548c37639d604bed150107fe058dbf844a9068bf7d8e19b303f65953f26",
+      "name": "heritagewise-windows-17.0.134-test.exe",
+      "sha256": "f375ee7887533666f4ae96604a1e2684795ed97dcf308e7648401cc9b07ea55e",
+      "bytes": 173403204,
       "platform": "windows",
       "label": "Windows 客戶版",
-      "url": "https://github.com/heritagewise/heritagewise.github.io/releases/download/v17.0.133-test/heritagewise-windows-17.0.133-test.exe"
+      "url": "https://github.com/heritagewise/heritagewise.github.io/releases/download/v17.0.134-test/heritagewise-windows-17.0.134-test.exe"
     },
     {
-      "name": "heritagewise-android-phone-17.0.133-test.apk",
+      "name": "heritagewise-android-phone-17.0.134-test.apk",
+      "sha256": "f51e1dd6476f25bcde1a95fd4ca19fdcc40ab08a0ce8e4c927e1586c0a4de7be",
       "bytes": 118676070,
-      "sha256": "6425d59d8c5caa1e6d7c8dda9b9d1daeeb3e1940bda4f6688b2ac1d0b937510c",
       "platform": "android-phone",
       "label": "Android 手機版",
-      "url": "https://github.com/heritagewise/heritagewise.github.io/releases/download/v17.0.133-test/heritagewise-android-phone-17.0.133-test.apk"
+      "url": "https://github.com/heritagewise/heritagewise.github.io/releases/download/v17.0.134-test/heritagewise-android-phone-17.0.134-test.apk"
     },
     {
-      "name": "heritagewise-android-tablet-17.0.133-test.apk",
+      "name": "heritagewise-android-tablet-17.0.134-test.apk",
+      "sha256": "b4ebb1727209c0a276131baca26919173e1adb8069fd3fdf636a8335756c67fd",
       "bytes": 118676074,
-      "sha256": "92a0c3766eb8abff32bed30c1cf3883386c535b69456762cae981ce5584e99c9",
       "platform": "android-tablet",
       "label": "Android 平板版",
-      "url": "https://github.com/heritagewise/heritagewise.github.io/releases/download/v17.0.133-test/heritagewise-android-tablet-17.0.133-test.apk"
+      "url": "https://github.com/heritagewise/heritagewise.github.io/releases/download/v17.0.134-test/heritagewise-android-tablet-17.0.134-test.apk"
     }
   ],
-  "checksumUrl": "https://github.com/heritagewise/heritagewise.github.io/releases/download/v17.0.133-test/SHA256SUMS-17.0.133-test.txt"
+  "checksumUrl": "https://github.com/heritagewise/heritagewise.github.io/releases/download/v17.0.134-test/SHA256SUMS-17.0.134-test.txt"
 }
